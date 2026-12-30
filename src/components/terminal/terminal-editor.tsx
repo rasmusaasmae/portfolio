@@ -34,7 +34,7 @@ export default function TerminalEditor(props: {
   return (
     <div
       id="terminalEditorWrapper"
-      className="w-full whitespace-pre-wrap font-mono text-sm"
+      className="w-full font-mono text-sm whitespace-pre-wrap"
     >
       {prompt} {editorValue}
       <span className="opacity-50">

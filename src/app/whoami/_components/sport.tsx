@@ -11,16 +11,16 @@ export default function Sport(props: {}) {
         <table className="table-auto text-sm">
           <thead className="border-b border-gray-600">
             <tr>
-              <th className="whitespace-nowrap border-e border-gray-600 px-2">
+              <th className="border-e border-gray-600 px-2 whitespace-nowrap">
                 Date
               </th>
-              <th className="whitespace-nowrap border-e border-gray-600 px-2">
+              <th className="border-e border-gray-600 px-2 whitespace-nowrap">
                 Competition
               </th>
-              <th className="whitespace-nowrap border-e border-gray-600 px-2">
+              <th className="border-e border-gray-600 px-2 whitespace-nowrap">
                 Distance
               </th>
-              <th className="whitespace-nowrap px-2 py-2">Time</th>
+              <th className="px-2 py-2 whitespace-nowrap">Time</th>
             </tr>
           </thead>
           <tbody>
@@ -31,10 +31,10 @@ export default function Sport(props: {}) {
               <td className="border-e border-gray-600 px-2 py-2">
                 KV MV sõjaväe viievõistluses
               </td>
-              <td className="whitespace-nowrap border-e border-gray-600 px-2 py-2">
+              <td className="border-e border-gray-600 px-2 py-2 whitespace-nowrap">
                 7.6 km
               </td>
-              <td className="whitespace-nowrap px-1">31:09</td>
+              <td className="px-1 whitespace-nowrap">31:09</td>
             </tr>
             <tr className="border-b border-gray-600">
               <td className="border-e border-gray-600 px-2 py-2">
@@ -43,10 +43,10 @@ export default function Sport(props: {}) {
               <td className="border-e border-gray-600 px-2 py-2">
                 51. jooks ümber Ülemiste järve
               </td>
-              <td className="whitespace-nowrap border-e border-gray-600 px-2 py-2">
+              <td className="border-e border-gray-600 px-2 py-2 whitespace-nowrap">
                 13.8 km
               </td>
-              <td className="whitespace-nowrap px-1">1:00:29</td>
+              <td className="px-1 whitespace-nowrap">1:00:29</td>
             </tr>
             <tr className="">
               <td className="border-e border-gray-600 px-2 py-2">
@@ -55,10 +55,10 @@ export default function Sport(props: {}) {
               <td className="border-e border-gray-600 px-2 py-2">
                 42. jooks ümber Pühajärve
               </td>
-              <td className="whitespace-nowrap border-e border-gray-600 px-2 py-2">
+              <td className="border-e border-gray-600 px-2 py-2 whitespace-nowrap">
                 10.7 km
               </td>
-              <td className="whitespace-nowrap px-1">48:18</td>
+              <td className="px-1 whitespace-nowrap">48:18</td>
             </tr>
           </tbody>
         </table>
